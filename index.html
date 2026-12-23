@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>James Conole · Your Reel · Talex Media</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" type="image/png" sizes="192x192" href="https://static.wixstatic.com/media/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png/v1/fill/w_192,h_192,lg_1,usm_0.66_1.00_0.01/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png"/>
+<link rel="shortcut icon" href="https://static.wixstatic.com/media/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png/v1/fill/w_32,h_32,lg_1,usm_0.66_1.00_0.01/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png" type="image/png"/>
+<link rel="apple-touch-icon" href="https://static.wixstatic.com/media/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png/v1/fill/w_180,h_180,lg_1,usm_0.66_1.00_0.01/3c6878_9a68ae0b3ff84e198fdd43fac493e294~mv2_d_1500_1500_s_2.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --o:#E85A0C;
+  --o-dim:rgba(232,90,12,0.08);
+  --o-mid:rgba(232,90,12,0.18);
+  --o-border:rgba(232,90,12,0.28);
+  --bg:#F5F2EC;
+  --surface:#FFFFFF;
+  --surface2:#FAF8F5;
+  --border:#E2DDD6;
+  --border-strong:#C8C2BA;
+  --txt:#1A1816;
+  --txt2:#6B625A;
+  --txt3:#A89E96;
+  --green:#2D8C52;
+  --green-bg:#EDF7F2;
+  --green-border:#A8D9BC;
+  --red:#C0392B;
+  --red-bg:#FDF0EE;
+  --red-border:#E8BEBC;
+  --amber:#B07D10;
+  --amber-bg:#FDF7EC;
+  --amber-border:#E0C880;
+}
+
+html{background:var(--bg);color:var(--txt);font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.6}
+body{background:var(--bg);min-height:100vh}
+#wrap{max-width:700px;margin:0 auto;padding:0 1.25rem 5rem}
+
+.disp{font-family:'Bebas Neue',sans-serif;letter-spacing:0.04em;line-height:1}
+.head{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:0.02em;line-height:1.1}
+.lbl{font-family:'Oswald',sans-serif;font-weight:500;font-size:11px;letter-spacing:0.14em;text-transform:uppercase}
+.italic{font-family:'EB Garamond',Georgia,serif;font-style:italic}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid var(--border)}
+.topbar-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.topbar-logo{height:28px;width:auto}
+.topbar-name{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:0.08em;color:var(--txt)}
+.topbar-right{display:flex;align-items:center;gap:12px}
+.topbar-cta{background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 14px;border-radius:6px;text-decoration:none;transition:background 0.15s}
+.topbar-cta:hover{background:#c94d08}
+
+.hero{padding:3rem 0 2.5rem;border-bottom:2px solid var(--o)}
+.hero-step{display:flex;align-items:center;gap:10px;margin-bottom:1.25rem;flex-wrap:wrap}
+.step-pill{background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;padding:3px 10px;border-radius:3px}
+.hero-eyebrow{font-family:'Oswald',sans-serif;font-size:12px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--txt2)}
+.hero-title{font-size:clamp(40px,8vw,66px);color:var(--txt);margin-bottom:0.5rem}
+.hero-tagline{font-size:clamp(19px,3.5vw,26px);color:var(--o);margin-bottom:1rem}
+
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:8px;background:var(--surface);overflow:hidden;margin:2rem 0}
+.stat-cell{padding:1rem;text-align:center;border-right:1px solid var(--border)}
+.stat-cell:last-child{border-right:none}
+.stat-num{font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:0.04em;color:var(--o)}
+.stat-label{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--txt3);font-family:'Oswald',sans-serif;font-weight:400}
+
+.source-link{font-size:11px;color:var(--txt3);text-decoration:none;border-bottom:1px dotted var(--border-strong);transition:color 0.15s,border-color 0.15s;white-space:nowrap;margin-left:4px;font-family:'Oswald',sans-serif;letter-spacing:0.04em;position:relative;z-index:2}
+.source-link:hover{color:var(--o);border-bottom-color:var(--o)}
+.source-link::before{content:"↗ "}
+
+.callout{border-left:3px solid var(--o);padding:1rem 1.25rem;background:var(--surface);border-radius:0 8px 8px 0;margin:1.75rem 0}
+.callout p{font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:16px;color:var(--txt);line-height:1.75}
+.callout-attr{margin-top:0.6rem;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--o);font-family:'Oswald',sans-serif;font-weight:500}
+.callout-attr a{color:inherit;border-bottom:1px dotted var(--border-strong);text-decoration:none;transition:color 0.15s,border-color 0.15s}
+.callout-attr a:hover{color:var(--o);border-bottom-color:var(--o)}
+
+.section-intro{margin-bottom:1.25rem}
+.section-intro-row{display:flex;align-items:center;gap:8px;margin-bottom:0.4rem}
+.sec-pill-dark{background:var(--txt);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;padding:3px 10px;border-radius:3px}
+.sec-pill-orange{background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;padding:3px 10px;border-radius:3px}
+.section-eyebrow{font-family:'Oswald',sans-serif;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--txt3)}
+.section-title{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:0.02em;line-height:1.1;font-size:22px;color:var(--txt);margin-bottom:0.25rem}
+.section-subtitle{font-size:13px;color:var(--txt3);font-style:italic;font-family:'EB Garamond',Georgia,serif}
+
+.section-block{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-bottom:1rem}
+.section-block p{font-size:14px;color:var(--txt2);line-height:1.8;margin-bottom:0.9rem}
+.section-block p:last-child{margin-bottom:0}
+.section-block strong{color:var(--txt);font-weight:500}
+.section-block em{font-family:'EB Garamond',Georgia,serif;font-style:italic;color:var(--txt)}
+.section-block a{color:var(--txt2);text-decoration:none;border-bottom:1px dotted var(--border-strong);transition:color 0.15s,border-color 0.15s}
+.section-block a:hover{color:var(--o);border-bottom-color:var(--o)}
+
+.rule{height:1px;background:var(--border);border:none;margin:1.5rem 0}
+.rule-orange{height:2px;background:var(--o);border:none;margin:2.5rem 0}
+
+.ideas-grid{display:flex;flex-direction:column;gap:0.75rem;margin-top:1rem}
+.idea-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.3rem;display:flex;gap:1.1rem;align-items:flex-start}
+.idea-card-featured{background:rgba(232,90,12,0.05);border-color:var(--o)}
+.idea-num{flex-shrink:0;width:36px;height:36px;background:var(--o);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;border-radius:6px;margin-top:2px;letter-spacing:0.04em}
+.idea-body{flex:1;min-width:0}
+.idea-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;color:var(--txt);letter-spacing:0.02em;margin-bottom:6px;line-height:1.35}
+.idea-desc{font-size:13.5px;color:var(--txt2);line-height:1.7}
+.idea-desc em{font-family:'EB Garamond',Georgia,serif;font-style:italic;color:var(--txt)}
+.idea-tag{margin-top:10px;font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:0.12em;color:var(--o);text-transform:uppercase;font-weight:600}
+.idea-tag a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--o)}
+.idea-tag a:hover{border-bottom-style:solid}
+.why-block{margin-top:0.95rem;padding-top:0.9rem;border-top:1px solid var(--border)}
+.why-label{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--o);margin-bottom:0.65rem}
+.why-list{display:flex;flex-direction:column;gap:0.55rem}
+.why-item{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--txt2);line-height:1.5}
+.why-item strong{color:var(--txt);font-weight:600}
+.pilot-body{font-size:12.5px;color:var(--txt2);line-height:1.7}
+.why-icon{flex-shrink:0;width:16px;height:16px;margin-top:1px}
+.why-icon svg{width:16px;height:16px;display:block;stroke:var(--o);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dir-list{list-style:none;padding:0;margin:0.6rem 0 1rem;display:flex;flex-direction:column;gap:0.65rem}
+.dir-item{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.7;color:var(--txt2)}
+.dir-item strong{color:var(--txt);font-weight:500}
+.dir-icon{flex-shrink:0;width:17px;height:17px;margin-top:3px}
+.dir-icon svg{width:17px;height:17px;display:block;stroke:var(--o);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+.reel-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:0.5rem}
+@media(max-width:560px){.reel-grid{grid-template-columns:1fr}}
+.reel-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:0.95rem 1.05rem;display:flex;flex-direction:column}
+.reel-eyebrow{font-family:'Oswald',sans-serif;font-size:9.5px;letter-spacing:0.16em;color:var(--o);text-transform:uppercase;font-weight:600;margin-bottom:0.4rem}
+.reel-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:13.5px;color:var(--txt);letter-spacing:0.03em;margin-bottom:0.45rem;line-height:1.3}
+.reel-body{font-size:12.5px;color:var(--txt2);line-height:1.6;flex:1;margin-bottom:0.5rem}
+.reel-body em{font-family:'EB Garamond',Georgia,serif;font-style:italic;color:var(--txt)}
+.reel-body a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--border-strong);transition:color 0.15s,border-color 0.15s}
+.reel-body a:hover{color:var(--o);border-bottom-color:var(--o)}
+
+.whats-inside{margin:0.5rem 0 1rem}
+.wi-heading{font-family:'Oswald',sans-serif;font-weight:600;font-size:18px;color:var(--txt);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:1rem;text-align:center}
+.whats-inside-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:560px){.whats-inside-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.whats-inside-grid{grid-template-columns:1fr}}
+.wi-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:0.95rem 1rem;text-decoration:none;color:inherit;transition:border-color 0.15s,background 0.15s}
+.wi-card:hover{border-color:var(--o);background:#FCFAF7}
+.wi-num{font-family:'Bebas Neue',sans-serif;font-size:30px;color:var(--o);line-height:1;letter-spacing:0.04em;margin-bottom:8px}
+.wi-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;color:var(--txt);letter-spacing:0.04em;margin-bottom:5px;line-height:1.3;text-transform:uppercase}
+.wi-desc{font-size:12.5px;color:var(--txt2);line-height:1.55}
+
+.case-card{background:var(--txt);border-radius:12px;padding:1.5rem 1.5rem 1.75rem;margin-bottom:1rem;color:#fff;overflow:hidden}
+.cs-label{font-family:'Oswald',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--o);margin-bottom:0.5rem}
+.cs-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,5vw,42px);letter-spacing:0.03em;line-height:1;color:#fff;margin-bottom:1.1rem}
+.cs-stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1.25rem}
+.cs-stat-cell{background:rgba(255,255,255,0.04);border-top:2px solid var(--o);padding:0.75rem 0.6rem 0.65rem}
+.cs-stat-num{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:0.03em;color:var(--o);line-height:1.05}
+.cs-stat-label{font-size:10px;color:rgba(255,255,255,0.55);line-height:1.35;margin-top:2px}
+.cs-section{border-left:3px solid var(--o);padding:0.5rem 0 0.5rem 0.85rem;margin-bottom:0.9rem}
+.cs-section:last-child{margin-bottom:0}
+.cs-section-label{font-family:'Oswald',sans-serif;font-weight:600;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--o);margin-bottom:0.35rem}
+.cs-section-body{font-size:13px;color:rgba(255,255,255,0.78);line-height:1.7}
+.cs-footer-meta{margin-top:1.1rem;padding-top:0.9rem;border-top:1px solid rgba(255,255,255,0.1);font-size:11px;color:rgba(255,255,255,0.45);font-family:'Oswald',sans-serif;letter-spacing:0.06em;text-align:center}
+.cs-video-embed{margin-top:1.25rem;position:relative;width:100%;aspect-ratio:16/9;background:#0F0E0D;border:1px solid rgba(255,255,255,0.08);border-radius:8px;overflow:hidden}
+.cs-video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block}
+
+.cred-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.25rem}
+.cred-chip{padding:6px 12px;border:1px solid var(--o-border);background:var(--o-dim);border-radius:4px;font-family:'Oswald',sans-serif;font-weight:500;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--o)}
+
+.byline{display:flex;gap:14px;align-items:center;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;margin:1.5rem 0}
+.byline-avatar{width:60px;height:60px;border-radius:50%;overflow:hidden;background:var(--o-dim);border:2px solid var(--o);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--o);flex-shrink:0}
+.byline-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.byline-body{flex:1;min-width:0}
+.byline-name{font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;color:var(--txt);letter-spacing:0.03em}
+.byline-sub{font-size:12px;color:var(--txt2);line-height:1.5;margin-top:2px}
+.byline-imdb{flex-shrink:0;display:inline-flex;align-items:center;text-decoration:none;transition:transform 0.15s ease}
+.byline-imdb:hover{transform:translateY(-1px)}
+.byline-imdb img{height:22px;width:auto;display:block;border-radius:3px}
+.trust-strip{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:1.6rem;padding:1.15rem 0 0.35rem}
+.trust-logo{width:auto;object-fit:contain;display:block;opacity:0.9}
+.trust-logo.discovery{height:22px}
+.trust-logo.nbc{height:15px}
+.trust-logo.bbc{height:24px}
+.trust-emmy{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1;text-align:center}
+.trust-emmy .n{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:0.03em;color:var(--o);line-height:1}
+.trust-emmy .t{font-family:'Oswald',sans-serif;font-size:8px;font-weight:500;letter-spacing:0.13em;text-transform:uppercase;color:var(--txt3);margin-top:1px}
+
+.brand-mark-row{display:flex;align-items:center;gap:14px;margin-bottom:1.25rem;flex-wrap:wrap}
+.brand-logo-wrap{width:56px;height:56px;border-radius:10px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:6px;flex-shrink:0}
+.brand-logo-wrap img{max-width:100%;max-height:100%;object-fit:contain}
+.brand-logo-fallback{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.04em;color:var(--o);line-height:1}
+
+.channel-grid{display:grid;grid-template-columns:1fr;gap:6px;margin-bottom:1rem}
+.channel-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:0.7rem 0.95rem;display:flex;gap:12px;align-items:flex-start;transition:border-color 0.15s,background 0.15s}
+.channel-card:hover{border-color:var(--o);background:#FCFAF7}
+.channel-card.channel-gap{border-style:dashed;background:var(--surface2)}
+.channel-link{position:absolute;inset:0;z-index:1;border-radius:8px}
+.channel-link:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+.channel-icon{width:18px;height:18px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px}
+.channel-icon svg{width:18px;height:18px;display:block}
+.channel-icon.linkedin svg{fill:#0A66C2}
+.channel-icon.youtube svg{fill:#FF0000}
+.channel-icon.facebook svg{fill:#1877F2}
+.channel-icon.instagram svg{fill:#E4405F}
+.channel-icon.twitter svg{fill:#000}
+.channel-icon.tiktok svg{fill:#000}
+.channel-icon.spotify svg{fill:#1DB954}
+.channel-icon.applepodcasts svg{fill:#832BC1}
+.channel-icon.podcast svg{fill:#832BC1}
+.channel-icon.threads svg{fill:#000}
+.channel-icon.substack svg{fill:#FF6719}
+.channel-icon.blog svg{fill:var(--txt2)}
+.channel-icon.website svg{fill:var(--txt)}
+.channel-icon.books svg{fill:var(--o)}
+.channel-icon.vimeo svg{fill:#1AB7EA}
+.channel-handle a,.channel-snippet a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--border-strong);transition:color 0.15s,border-color 0.15s}
+.channel-handle a:hover,.channel-snippet a:hover{color:var(--o);border-bottom-color:var(--o)}
+.channel-body{flex:1;min-width:0}
+.channel-head{display:flex;align-items:baseline;gap:8px;margin-bottom:2px;flex-wrap:wrap}
+.channel-name{font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;color:var(--txt);letter-spacing:0.06em;text-transform:uppercase}
+.channel-handle{font-size:11px;color:var(--txt3);font-family:'Oswald',sans-serif;letter-spacing:0.04em}
+.channel-snippet{font-size:13px;color:var(--txt2);line-height:1.55}
+.channel-snippet em{font-family:'EB Garamond',Georgia,serif;font-style:italic;color:var(--txt)}
+.channel-snippet ul{list-style:none;padding:0;margin:0 0 6px 0}
+.channel-snippet ul li{position:relative;padding-left:14px;margin-bottom:3px}
+.channel-snippet ul li::before{content:"·";position:absolute;left:4px;top:-2px;color:var(--o);font-weight:700;font-size:16px;line-height:1}
+.channel-snippet ul li:last-child{margin-bottom:0}
+.channel-gap .channel-snippet ul li::before{color:var(--txt3)}
+
+.cta-block{background:var(--txt);border-radius:12px;padding:2.25rem 1.75rem;margin-top:2rem;text-align:center}
+.cta-eyebrow{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(232,90,12,0.9);font-family:'Oswald',sans-serif;font-weight:500;margin-bottom:0.75rem}
+.cta-headline{font-size:clamp(28px,5vw,44px);color:#fff;margin-bottom:0.6rem}
+.cta-sub{font-size:13.5px;color:rgba(255,255,255,0.65);line-height:1.75;max-width:480px;margin:0 auto 1.75rem}
+.cta-primary{display:inline-block;background:var(--o);color:#fff;padding:14px 30px;border-radius:8px;font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.15s,transform 0.1s}
+.cta-primary:hover{background:#c94d08}
+.cta-primary:active{transform:scale(0.98)}
+.cta-reply{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,0.08);font-size:13px;color:rgba(255,255,255,0.55);font-family:'EB Garamond',Georgia,serif;font-style:italic;line-height:1.6}
+
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem;margin-bottom:8px}
+.faq-q{font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;color:var(--txt);margin-bottom:6px;letter-spacing:0.02em}
+.faq-a{font-size:13px;color:var(--txt2);line-height:1.7}
+
+.site-footer{margin-top:3rem;padding:1.5rem 0 1rem;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-brand{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:0.08em;color:var(--txt2)}
+.footer-links{display:flex;gap:1.25rem;flex-wrap:wrap}
+.footer-links a{font-size:12px;color:var(--txt3);text-decoration:none;letter-spacing:0.06em;font-family:'Oswald',sans-serif;text-transform:uppercase}
+.footer-links a:hover{color:var(--o)}
+.footer-copy{font-size:11px;color:var(--txt3);width:100%}
+
+@media print{
+  body{background:#fff}
+  .topbar-cta,.cta-primary{display:none}
+}
+
+/* ── proof-led concept cards ────────────────────────────────────── */
+.scale-label{display:block;font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;
+  letter-spacing:0.14em;text-transform:uppercase;color:var(--o);margin-bottom:6px}
+.prec{margin-top:0.85rem;padding:0.95rem 1rem 0.85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg)}
+.prec-label{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:0.12em;
+  text-transform:uppercase;color:var(--txt3);margin-bottom:0.7rem}
+.prec-spec{margin:0 0 0.9rem;display:grid;grid-template-columns:auto 1fr;gap:0.35rem 0.9rem}
+.prec-spec dt{font-family:'Oswald',sans-serif;font-size:10.5px;font-weight:500;letter-spacing:0.07em;
+  text-transform:uppercase;color:var(--txt3);white-space:nowrap;padding-top:2px}
+.prec-spec dd{margin:0;font-size:13px;color:var(--txt2);line-height:1.6}
+.proj-video-embed{position:relative;width:100%;aspect-ratio:16/9;background:#141414;
+  border-radius:8px;overflow:hidden;margin-bottom:0.85rem}
+.proj-video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block}
+.video-facade{cursor:pointer}
+.vf-thumb{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
+.vf-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:40px;
+  border-radius:9px;background:rgba(20,20,20,0.82);display:block}
+.vf-play:after{content:"";position:absolute;top:50%;left:52%;transform:translate(-50%,-50%);
+  border-style:solid;border-width:8px 0 8px 14px;border-color:transparent transparent transparent #fff}
+.video-facade:hover .vf-play{background:var(--o)}
+.vf-title{position:absolute;left:0;right:0;bottom:0;padding:0.5rem 0.7rem;font-size:11px;
+  font-family:'Oswald',sans-serif;letter-spacing:0.05em;text-transform:uppercase;color:#fff;
+  background:linear-gradient(to top,rgba(0,0,0,0.78),rgba(0,0,0,0))}
+.stat-strip-sm{margin:0 0 0.75rem!important}
+.stat-strip-sm .stat-num{font-size:26px}
+.stat-strip-sm .stat-cell{padding:0.65rem 0.5rem}
+.prec-note{margin:0;font-size:12px;color:var(--txt3);line-height:1.65}
+.prec-note a{color:var(--o);text-decoration:none;border-bottom:1px solid rgba(232,90,12,0.35)}
+.apply{margin-top:1rem;padding-left:0.95rem;border-left:2px solid var(--o)}
+.apply-label{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:0.12em;
+  text-transform:uppercase;color:var(--o);margin-bottom:0.42rem}
+.apply p{margin:0 0 0.45rem;font-size:13.5px;color:var(--txt2);line-height:1.7}
+.apply p:last-child{margin-bottom:0}
+.apply-names{font-size:12.5px!important;color:var(--txt3)!important}
+.apply-names strong{color:var(--txt);font-weight:500}
+@media(max-width:640px){.prec-spec{grid-template-columns:1fr;gap:0.15rem}
+  .prec-spec dt{padding-top:6px}}
+</style>
+<style id="talex-modern">
+:root{
+  --o-hover:#c94d08;--soft:#4a4640;--ease:cubic-bezier(.2,.7,.2,1);
+  --shadow-sm:0 1px 2px rgba(26,24,22,.05),0 6px 20px rgba(26,24,22,.06);
+  --shadow-md:0 2px 4px rgba(26,24,22,.06),0 18px 44px rgba(26,24,22,.12);
+  --glow:0 8px 22px rgba(232,90,12,.32);--r:16px;
+}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
+#wrap{max-width:780px;padding:0 1.4rem 5rem}
+
+/* Sticky, frosted top bar */
+.topbar{position:sticky;top:0;z-index:20;margin:0 -1.4rem;padding:.9rem 1.4rem;border-bottom:1px solid transparent;
+  background:rgba(245,242,236,.8);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);
+  transition:border-color .3s,box-shadow .3s}
+.topbar.scrolled{border-bottom-color:var(--border);box-shadow:0 6px 20px rgba(26,24,22,.05)}
+.topbar-cta{border-radius:999px;padding:9px 18px;box-shadow:var(--glow);transition:transform .15s var(--ease),background .2s,box-shadow .25s var(--ease)}
+.topbar-cta:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(232,90,12,.36)}
+
+/* Intro video */
+.vsl-intro .vsl-frame{border-radius:var(--r)!important;border:0!important;box-shadow:var(--shadow-md)}
+
+/* Hero */
+.hero{padding:3.2rem 0 2.6rem;border-bottom:0;position:relative}
+.hero::after{content:"";display:block;height:3px;width:88px;margin-top:1.8rem;border-radius:999px;background:var(--o);box-shadow:var(--glow)}
+.brand-logo-wrap{width:auto;min-width:64px;height:64px;padding:10px 14px;border-radius:14px;border:0;box-shadow:var(--shadow-sm)}
+.step-pill{border-radius:999px;padding:5px 13px;box-shadow:var(--glow)}
+.hero-eyebrow{color:var(--soft)}
+.hero-title{font-size:clamp(44px,8.6vw,74px);line-height:.98;letter-spacing:.01em;margin-bottom:.9rem}
+.hero-tagline{font-size:clamp(20px,3.4vw,26px);line-height:1.4;color:var(--soft);max-width:34em}
+
+/* Stat strip: three cards instead of one ruled box */
+.stat-strip{gap:12px;border:0;background:none;overflow:visible}
+.stat-cell{background:var(--surface);border:1px solid var(--border)!important;border-radius:14px;box-shadow:var(--shadow-sm);padding:1.15rem .8rem}
+.stat-num{font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.stat-label{margin-top:.35rem;color:var(--txt2)}
+.stat-strip-sm{gap:8px}
+.stat-strip-sm .stat-cell{box-shadow:none;background:var(--surface2)}
+
+/* Callout: the dark quote card */
+.callout{position:relative;overflow:hidden;background:var(--txt);border:0;border-radius:var(--r);padding:1.6rem 1.7rem;box-shadow:var(--shadow-md)}
+.callout::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(232,90,12,.38),transparent);top:-190px;right:-120px;pointer-events:none}
+.callout > *{position:relative}
+.callout p{color:#fff;font-size:24px;line-height:1.35}
+.callout-attr{color:#F3B08A}
+.callout-attr a{border-bottom-color:rgba(243,176,138,.5)}
+
+/* Byline + trust strip */
+.byline{border:0;border-radius:var(--r);box-shadow:var(--shadow-sm);padding:1.1rem 1.3rem}
+.trust-logo{filter:grayscale(1);opacity:.7;transition:opacity .2s,filter .2s}
+.trust-logo:hover{filter:none;opacity:1}
+
+/* Generic white blocks */
+.section-block,.faq-item{border:0;border-radius:var(--r);box-shadow:var(--shadow-sm)}
+.section-block{padding:1.7rem 1.8rem}
+.section-block p{font-size:15px}
+
+/* What's Inside */
+.wi-heading{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:30px;letter-spacing:.04em}
+.whats-inside-grid{gap:12px}
+.wi-card{border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow-sm);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .2s}
+.wi-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--o);background:var(--surface)}
+.wi-num{font-size:34px}
+
+/* Section dividers and headings */
+.rule-orange{height:1px;margin:3.2rem 0;background:linear-gradient(90deg,transparent,var(--border-strong) 15%,var(--border-strong) 85%,transparent)}
+.sec-pill-orange,.sec-pill-dark{border-radius:999px;padding:4px 12px}
+.sec-pill-orange{box-shadow:var(--glow)}
+.section-eyebrow{color:var(--o)}
+.section-title{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(32px,5.4vw,44px);letter-spacing:.02em;line-height:1;margin:.3rem 0 .5rem}
+.section-subtitle{font-size:17px;line-height:1.5;color:var(--txt2);max-width:40em}
+
+/* Section 01 channel cards */
+.channel-grid{gap:12px}
+.channel-card{border-radius:14px;padding:1.05rem 1.2rem;box-shadow:var(--shadow-sm);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .2s}
+.channel-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);background:var(--surface)}
+.channel-icon{width:34px;height:34px;margin-top:0;border-radius:10px;background:var(--surface2);border:1px solid var(--border)}
+.channel-name{font-size:13px}
+.channel-snippet{font-size:14px;line-height:1.6}
+
+/* Section 02 proof-led cards */
+.ideas-grid{gap:1.4rem}
+.idea-card{border:1px solid var(--border);border-radius:20px;padding:1.6rem 1.6rem 1.7rem;box-shadow:var(--shadow-md);gap:1.2rem}
+.idea-card-featured{background:var(--surface);border-color:var(--border)}
+.idea-num{width:44px;height:44px;border-radius:50%;font-size:22px;box-shadow:var(--glow)}
+.scale-label{display:inline-block!important;padding:.32rem .7rem;border-radius:999px;border:1px solid #F3B08A;background:#FFF8F3;margin-bottom:.7rem!important}
+.idea-title{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(28px,4.6vw,36px);letter-spacing:.02em;line-height:1;margin-bottom:.4rem}
+.prec{border:0;border-radius:14px;background:var(--surface2);padding:1.15rem 1.15rem 1rem;margin-top:1rem}
+.prec-spec dd{font-size:13.5px}
+.proj-video-embed{border-radius:14px;box-shadow:var(--shadow-md)}
+.vf-thumb{transition:transform .8s var(--ease)}
+.video-facade:hover .vf-thumb{transform:scale(1.04)}
+.vf-play{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.75);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .25s var(--ease),background .2s}
+.vf-play:after{border-color:transparent transparent transparent var(--txt);left:54%}
+.video-facade:hover .vf-play,.video-facade:focus-visible .vf-play{background:rgba(255,255,255,.95);transform:translate(-50%,-50%) scale(1.08)}
+.video-facade:focus-visible{outline:3px solid rgba(232,90,12,.45);outline-offset:3px}
+.apply{border-left:0;padding:1.1rem 1.2rem;border-radius:14px;background:#FFF8F3;border:1px solid #F7D3BE;margin-top:1.1rem}
+.apply p{font-size:15px;color:var(--txt);line-height:1.7}
+.why-block{border-top:0;margin-top:1.1rem;padding-top:0}
+.why-list{gap:.7rem}
+.why-item{font-size:14px;line-height:1.55}
+.why-icon{width:28px;height:28px;border-radius:50%;background:var(--o-dim);display:flex;align-items:center;justify-content:center;margin-top:-3px}
+.why-icon svg{width:14px;height:14px}
+
+/* Section 03 framework list */
+.dir-item{font-size:15px}
+
+/* Section 04 case studies */
+.case-card{position:relative;border-radius:20px;padding:1.8rem 1.7rem 2rem;box-shadow:var(--shadow-md)}
+.case-card::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(232,90,12,.3),transparent);top:-240px;left:-160px;pointer-events:none}
+.case-card > *{position:relative}
+.cs-stat-cell{border-radius:10px;border-top-width:0;box-shadow:inset 0 2px 0 var(--o)}
+.cs-video-embed{border-radius:14px}
+.cred-chip{border-radius:999px;padding:6px 13px}
+
+/* CTA */
+.cta-block{position:relative;overflow:hidden;border-radius:24px;padding:2.6rem 2rem;box-shadow:var(--shadow-md)}
+.cta-block::before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(232,90,12,.45),transparent);top:-240px;left:-150px;pointer-events:none}
+.cta-block > *{position:relative}
+.cta-eyebrow{color:#F3B08A}
+.cta-primary{border-radius:999px;padding:15px 32px;box-shadow:var(--glow);transition:transform .15s var(--ease),background .2s,box-shadow .25s var(--ease)}
+.cta-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,90,12,.42)}
+.cta-primary:focus-visible,.topbar-cta:focus-visible{outline:3px solid rgba(232,90,12,.45);outline-offset:3px}
+
+/* FAQ */
+.faq-item{padding:1.15rem 1.35rem;margin-bottom:10px}
+.faq-a{font-size:14px}
+
+/* Scroll reveal: only when JS has run and motion is allowed */
+.tm-js .tm-reveal{opacity:0;transform:translateY(18px)}
+.tm-js .tm-reveal.tm-in{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tm-js .tm-reveal{opacity:1;transform:none;transition:none}
+  .wi-card,.channel-card,.cta-primary,.topbar-cta,.vf-thumb{transition:none}
+}
+@media (max-width:560px){
+  #wrap{padding:0 1rem 4rem}
+  .topbar{margin:0 -1rem;padding:.8rem 1rem}
+  .stat-strip{grid-template-columns:1fr;gap:8px}
+  .stat-cell{display:flex;align-items:baseline;gap:.8rem;text-align:left;padding:.9rem 1.1rem}
+  .stat-strip-sm{grid-template-columns:repeat(3,1fr)}
+  .stat-strip-sm .stat-cell{display:block;text-align:center;padding:.6rem .3rem}
+  .idea-card{flex-direction:column;padding:1.3rem 1.15rem 1.4rem;border-radius:18px}
+  .callout p{font-size:20px}
+  .section-block{padding:1.3rem 1.25rem}
+}
+@media print{.topbar{position:static}.tm-js .tm-reveal{opacity:1;transform:none}}
+</style>
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('tm-js');
+  function ready(fn){ document.readyState !== 'loading' ? fn() : document.addEventListener('DOMContentLoaded', fn); }
+  ready(function(){
+    var bar = document.querySelector('.topbar');
+    if (bar) {
+      var onScroll = function(){ bar.classList.toggle('scrolled', window.scrollY > 8); };
+      window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    }
+    var sel = '.stat-cell, .callout, .byline, .section-block, .wi-card, .section-intro, .channel-card, .idea-card, .case-card, .cta-block, .faq-item';
+    // Only content below the first screen is hidden for a reveal, so nothing visible ever blinks.
+    var els = Array.prototype.slice.call(document.querySelectorAll(sel)).filter(function(el){
+      return el.getBoundingClientRect().top > window.innerHeight;
+    });
+    if (reduce || !('IntersectionObserver' in window)) return;
+    els.forEach(function(el){
+      var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      el.style.setProperty('--d', Math.min(sibs, 5) * 70 + 'ms');
+      el.classList.add('tm-reveal');
+    });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('tm-in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.06});
+    els.forEach(function(el){ io.observe(el); });
+  });
+})();
+</script>
+<style>
+/* Links take their colour here: an inline style would stop shared-edit.py from making the sentence editable. */
+.section-subtitle a,.panel p a,.why-item a,.apply-block a,.reel-notes a{color:inherit}
+.reel-foot a{color:var(--o)}
+.hero-tagline::after{display:none}
+.hero-list{list-style:none;counter-reset:s;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.hero-list li{counter-increment:s;position:relative;padding-left:52px;font-size:18px;line-height:26px;color:var(--txt)}
+.hero-list li::before{content:"0" counter(s);position:absolute;left:0;top:1px;width:38px;border-radius:999px;background:var(--o);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;line-height:24px;text-align:center}
+.reel-row{display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:center;margin-top:1.4rem}
+.reel-phone{border-radius:26px;overflow:hidden;background:#141414;box-shadow:var(--shadow-md);aspect-ratio:9/16;border:6px solid var(--txt)}
+.reel-phone video{width:100%;height:100%;display:block;object-fit:cover}
+.reel-notes{display:flex;flex-direction:column;gap:1.2rem}
+.reel-notes h3,.panel h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;letter-spacing:.02em;margin:0 0 .3rem;color:var(--txt)}
+.reel-notes p,.panel p{margin:0;font-size:15px;line-height:1.65;color:var(--txt2)}
+.reel-foot{margin:1.4rem 0 0;font-size:13.5px;line-height:1.6;color:var(--txt2)}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow-sm);padding:1.4rem 1.5rem;margin-top:1rem}
+.panel p + p{margin-top:.7rem}
+.short-row{display:grid;grid-template-columns:170px 1fr;gap:1.4rem;align-items:center}
+.short-embed{aspect-ratio:9/16!important;margin:0!important}
+.big-n{font-family:'Bebas Neue',sans-serif;font-size:46px;line-height:1;color:var(--o)}
+.big-l{font-size:13px;color:var(--txt2);margin-bottom:.8rem}
+.bars{display:flex;flex-direction:column;gap:.7rem;margin:1.1rem 0 .9rem}
+.bar{display:block;text-decoration:none;color:var(--txt)}
+.bar-t{display:block;font-size:13px;line-height:1.35;margin-bottom:3px}
+.bar:hover .bar-t{color:var(--o)}
+.bar-row{display:flex;align-items:center;gap:8px}
+.bar-f{height:13px;border-radius:4px;background:#A9A196;min-width:4px}
+.bar.hot .bar-f{background:var(--o)}
+.bar-n{font-size:12.5px;color:var(--txt2);font-variant-numeric:tabular-nums}
+.key{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:12.5px;color:var(--txt2);margin-top:.7rem}
+.key i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:#A9A196}
+.key .k1{background:var(--o)}
+.src{font-size:12.5px;color:var(--txt2);margin-top:1rem}
+.full-row{grid-template-columns:300px 1fr}
+.full-embed{margin:0!important}
+.fb-q{margin-top:1.3rem}.panel .fb-q p{color:var(--txt);font-weight:600}
+.fb-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:.6rem}
+.fb-opts label{position:relative;cursor:pointer}
+.fb-opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.fb-opts span{display:block;min-width:44px;padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font-size:14.5px;line-height:1.5;text-align:center;color:var(--txt)}
+.fb-opts label:hover span{border-color:var(--o)}
+.fb-opts input:checked + span{background:var(--o);border-color:var(--o);color:#fff}
+.fb-opts input:focus-visible + span{outline:3px solid var(--txt);outline-offset:2px}
+.fb textarea{display:block;width:100%;box-sizing:border-box;min-height:84px;margin-top:.6rem;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font:inherit;font-size:16px;line-height:1.5;color:var(--txt);resize:vertical}
+.fb textarea:focus{outline:2px solid var(--o)}
+.reel-cta{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.reel-cta .cta-primary{flex:none;margin:0}
+.fb-send{margin-top:1.3rem;border:0;cursor:pointer;font-family:inherit}
+.fb-send:disabled{opacity:.6;cursor:default}
+.panel .fb-msg{margin-top:.8rem;min-height:1.6em}
+@media(max-width:640px){.reel-cta{flex-direction:column;align-items:flex-start;gap:1.1rem}.fb-ten{display:grid;grid-template-columns:repeat(5,1fr)}.fb-ten span{min-width:0;padding:10px 0}.reel-row{grid-template-columns:1fr;gap:1.5rem}.reel-phone{max-width:290px;width:100%;margin:0 auto}
+ .short-row{grid-template-columns:118px 1fr;gap:1rem}.full-row{grid-template-columns:1fr}.panel{padding:1.15rem 1.1rem}}
+</style>
+</head>
+<body>
+<div id="wrap">
+
+<nav class="topbar">
+    <a class="topbar-brand" href="https://www.talexmedia.com" target="_blank">
+      <img class="topbar-logo"
+        src="https://static.wixstatic.com/media/3c6878_456d81e9cdb84e6c8bb3260ebfcc0523~mv2.png"
+        alt="Talex Media"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"
+      />
+      <span class="topbar-name" style="display:none">TALEX MEDIA</span>
+    </a>
+    <div class="topbar-right">
+      <a class="topbar-cta" href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+  </nav>
+
+<header class="hero">
+  <div class="step-pill" style="display:inline-block" data-fid="f001">Made For James Conole</div>
+  <h1 class="disp hero-title" style="margin-top:1rem" data-fid="f002">Your Reel<br/>And Ideas For More Stories</h1>
+  <div class="italic hero-tagline" data-talex-scope="personalized" data-fid="f003">Contents:</div>
+  <ol class="hero-list" data-talex-scope="personalized">
+    <li data-fid="f004">Your reel</li>
+    <li data-fid="f005">Where more stories could fit</li>
+    <li data-fid="f006">Two show ideas</li>
+  </ol>
+</header>
+
+<div class="byline">
+    <div class="byline-avatar">
+      <img src="https://static.wixstatic.com/media/3c6878_f5b394fdd9fb45c98fc7e838f91ea231~mv2.jpg" alt="Tom Langan"
+           onerror="this.style.display='none'; this.parentElement.textContent='TL'" />
+    </div>
+    <div class="byline-body">
+      <div class="byline-name" data-fid="f007">Prepared by Tom Langan · Founder, Talex Media</div>
+      <div class="byline-sub" data-fid="f008">Author of <em>Legendeering</em></div>
+    </div>
+    <a class="byline-imdb" href="https://www.imdb.com/name/nm5209355/" target="_blank" rel="noopener" aria-label="Tom Langan on IMDb">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/IMDB_Logo_2016.svg" alt="IMDb"/>
+    </a>
+  </div>
+
+<hr class="rule-orange"/>
+
+<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">01</span><span class="section-eyebrow" data-fid="f009">The Reel</span></div><h2 class="section-title" data-fid="f010">Here's Your Reel</h2><p class="section-subtitle" data-talex-scope="personalized" data-fid="f011">We cut this reel from <a href="https://www.youtube.com/watch?v=R6SAg39iCCs" target="_blank" rel="noopener">I Am (Politely) Begging You To Avoid These Retirement Rules</a></p></div>
+<div class="reel-row">
+  <div class="reel-phone"><video controls playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-draft.mp4"></video></div>
+  <div class="reel-notes" data-talex-scope="personalized">
+    <div><h3 data-fid="f012">We followed one idea</h3><p data-fid="f013">Your video covers three pieces of advice in 20 minutes. The reel stays with the first one and your question about whether a surfer ever stops because they've had enough waves.</p></div>
+    <div><h3 data-fid="f014">We built it around a client's story</h3><p data-fid="f015">A client at your first firm retired early and the numbers worked, but they kept coming into the office because they had nothing else to do. People can follow that story without knowing anything about retirement planning.</p></div>
+    <div><h3 data-fid="f016">We ended on your advice</h3><p data-fid="f017">The reel ends with the first step you'd give someone who is five to 10 years from retiring: decide which parts of work you'd keep even if you didn't need the money. The other two steps are in the full video.</p></div>
+  </div>
+</div>
+<p class="reel-foot" data-talex-scope="personalized" data-fid="f018"><i>Your adviser disclosure is on screen at the end. We'd suggest your compliance team watches the reel before you post it, because it includes a story about a client from your first firm. When you post it, add a link to the full video.</i></p>
+<form class="panel fb" id="reel-feedback" novalidate>
+  <h3 data-fid="f019">What did you think of the reel?</h3>
+  <p data-fid="f020">Give our team at Talex Media some feedback on the reel we created. Feel free to skip any question.</p>
+  <div class="fb-q" role="group" aria-labelledby="fb1"><p id="fb1" data-fid="f021">How would you rate it out of 10?</p><div class="fb-opts fb-ten"><label><input type="radio" name="rating" value="1"/><span>1</span></label><label><input type="radio" name="rating" value="2"/><span>2</span></label><label><input type="radio" name="rating" value="3"/><span>3</span></label><label><input type="radio" name="rating" value="4"/><span>4</span></label><label><input type="radio" name="rating" value="5"/><span>5</span></label><label><input type="radio" name="rating" value="6"/><span>6</span></label><label><input type="radio" name="rating" value="7"/><span>7</span></label><label><input type="radio" name="rating" value="8"/><span>8</span></label><label><input type="radio" name="rating" value="9"/><span>9</span></label><label><input type="radio" name="rating" value="10"/><span>10</span></label></div></div>
+  <div class="fb-q" role="group" aria-labelledby="fb2"><p id="fb2" data-fid="f022">Would you post it?</p><div class="fb-opts"><label><input type="radio" name="post" value="Yes, as it is"/><span>Yes, as it is</span></label><label><input type="radio" name="post" value="Yes, with some changes"/><span>Yes, with some changes</span></label><label><input type="radio" name="post" value="No"/><span>No</span></label></div></div>
+  <div class="fb-q" role="group" aria-labelledby="fb3"><p id="fb3" data-fid="f023">Which parts would you change? Pick as many as you like.</p><div class="fb-opts"><label><input type="checkbox" name="change" value="The opening"/><span>The opening</span></label><label><input type="checkbox" name="change" value="The captions"/><span>The captions</span></label><label><input type="checkbox" name="change" value="The music and sound"/><span>The music and sound</span></label><label><input type="checkbox" name="change" value="The length"/><span>The length</span></label><label><input type="checkbox" name="change" value="The look and colors"/><span>The look and colors</span></label><label><input type="checkbox" name="change" value="Nothing"/><span>Nothing</span></label></div></div>
+  <div class="fb-q"><p id="fb4" data-fid="f024">What would make it better?</p><textarea name="better" maxlength="2000" aria-labelledby="fb4"></textarea></div>
+  <div class="fb-q"><p id="fb5" data-fid="f025">Is there anything else you'd like to tell us?</p><textarea name="other" maxlength="2000" aria-labelledby="fb5"></textarea></div>
+  <button class="cta-primary fb-send" type="submit">Send Feedback</button>
+  <p class="fb-msg" role="status" aria-live="polite"></p>
+</form>
+<script>
+(function(){
+  var f=document.getElementById('reel-feedback'),b=f.querySelector('.fb-send'),m=f.querySelector('.fb-msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f),a={rating:Number(d.get('rating'))||null,post:d.get('post'),change:d.getAll('change'),better:(d.get('better')||'').trim(),other:(d.get('other')||'').trim()};
+    if(!a.rating&&!a.post&&!a.change.length&&!a.better&&!a.other){m.textContent='Please answer at least one question first.';return}
+    a.at=Date.now();
+    a.test=!!document.getElementById('tm-edit')||location.hostname!=='talexmedia.github.io'; /* editing on = still being reviewed inside Talex */
+    b.disabled=true;m.textContent='Sending...';
+    fetch('https://talex-media-default-rtdb.firebaseio.com/drafts/root-financial-stories-feedback-3e8e63c9f2b94874/answers.json',{method:'POST',body:JSON.stringify(a)}).then(function(r){
+      if(!r.ok)throw 0;
+      b.textContent='Sent';m.textContent='Thank you. We got your feedback.';
+    }).catch(function(){b.disabled=false;m.textContent="That didn't send. Your answers are still here, so please try again."});
+  });
+})();
+</script>
+<div class="panel reel-cta">
+  <div><h3 data-fid="f026">Would you like more reels like this?</h3>
+  <p data-fid="f027">Book a short call with our team and we'll talk you through how we can produce more just like this one for you.</p></div>
+  <a class="cta-primary" href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank" rel="noopener">Book A Call About Reels →</a>
+</div>
+
+<hr class="rule-orange"/>
+
+<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">02</span><span class="section-eyebrow" data-fid="f028">The Opportunity</span></div><h2 class="section-title" data-fid="f029">Where More Stories Could Fit</h2><p class="section-subtitle" data-talex-scope="personalized" data-fid="f030">Most of your popular videos teach. We think there's room for videos that tell a story from beginning to end.</p></div>
+<div class="panel" data-talex-scope="personalized">
+  <h3 data-fid="f031">Your most-watched videos teach</h3>
+  <p data-fid="f032">Eight of your 10 most-watched full-length videos are about Social Security, taxes or how much people can spend in retirement.</p>
+</div>
+<div class="panel" data-talex-scope="personalized">
+  <h3 data-fid="f033">You've already started telling stories</h3>
+  <p data-fid="f034">In November and December 2025 you published eight Retirement Reality episodes, where you talk to retirees over video call. <a href="https://www.youtube.com/watch?v=eGeh8T7F-v0" target="_blank" rel="noopener">Darren's episode</a> has 31,788 views. The other seven have between 5,695 and 11,387.</p>
+  <p data-fid="f035">We like these stories. Filming some of them where the retirees live would also let viewers see what their days look like now.</p>
+</div>
+<div class="panel" data-talex-scope="personalized">
+  <h3 data-fid="f036">What we've seen from other brands</h3>
+  <p data-fid="f037">For our <a href="https://talexmedia.github.io/2027-branded-series-report/" target="_blank" rel="noopener">2027 Branded Series Report</a>, we looked at 19 brand series on YouTube. YETI's documentary series, YETI Presents, makes up about 31% of its channel's lifetime views. You can watch one of those films in the first idea below.</p>
+</div>
+
+<hr class="rule-orange"/>
+
+<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">03</span><span class="section-eyebrow" data-fid="f038">Two Ideas</span></div><h2 class="section-title" data-fid="f039">Two Story Formats For Your Channel</h2><p class="section-subtitle" data-talex-scope="personalized" data-fid="f040">One documentary series about retirees, and one makeover series about their plans.</p></div>
+<div class="ideas-grid">
+
+    <div class="idea-card idea-card-featured">
+      <div class="idea-num">01</div>
+      <div class="idea-body">
+        <div class="scale-label" data-fid="f041">Long-Form Episodic &middot; Flagship, ongoing</div>
+        <div class="idea-title" data-fid="f042">A returning documentary series</div>
+        <div class="prec"><div class="prec-label" data-fid="f043">The format, and a company that has already run it</div><dl class="prec-spec"><dt data-fid="f044">Format</dt><dd data-fid="f045">A docuseries featuring one real person per episode, telling their own story.</dd><dt data-fid="f046">Entertainment reference</dt><dd data-fid="f047"><em>Parts Unknown</em> (the Anthony Bourdain travel series that visited one place per episode)</dd><dt data-fid="f048">A company that did it</dt><dd data-fid="f049">YETI, <em>YETI Presents</em>. A cooler company built a library of short documentaries about the people who use its gear</dd><dt data-fid="f050">Episode length</dt><dd data-fid="f051">10-20 minutes per episode</dd></dl><div class="proj-video-embed video-facade" data-yt="OmrufRLGdAk" role="button" tabindex="0" aria-label="Play video: YETI Presents, A Thousand Casts"><img class="vf-thumb" src="https://i.ytimg.com/vi/OmrufRLGdAk/hqdefault.jpg" alt="" onerror="this.style.display='none'"><span class="vf-play" aria-hidden="true"></span><span class="vf-title">A Thousand Casts &middot; YETI Presents</span></div><div class="stat-strip stat-strip-sm"><div class="stat-cell"><div class="stat-num" data-fid="f052">1,344,426</div><div class="stat-label" data-fid="f053">Views On The Top Film</div></div><div class="stat-cell"><div class="stat-num" data-fid="f054">90</div><div class="stat-label" data-fid="f055">Films In The Library</div></div><div class="stat-cell"><div class="stat-num" data-fid="f056">37.6M</div><div class="stat-label" data-fid="f057">Views Across The Library</div></div></div><p class="prec-note" data-fid="f058">YETI has published 90 of these films. The one above runs 28 minutes and is the most watched of all of them. Runtime and view count read from YouTube on 24 August 2026. <a href="https://www.youtube.com/watch?v=OmrufRLGdAk" target="_blank" rel="noopener">Watch the film</a></p></div>
+        <div class="apply" data-talex-scope="personalized"><div class="apply-label" data-fid="f059">How Root Financial could use it</div><p data-fid="f060">You have already filmed eight conversations with retirees and given the series a name, Retirement Reality. A documentary version could follow one retiree per episode, from the decision to stop working to what their days look like now. The value is that people who are close to retiring get to see how it went for someone else.</p></div>
+        <div class="why-block" data-talex-scope="personalized"><div class="why-label" data-fid="f061">Why a documentary series fits your channel</div><div class="why-list"><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></span><span data-fid="f062"><strong>You already know the questions.</strong> In <a href="https://www.youtube.com/watch?v=ZXDTptCQfjo" target="_blank" rel="noopener">Kent's episode</a>, you ask how he decided to retire at 50 and what his first nine months were like.</span></div><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path></svg></span><span data-fid="f063"><strong>It shows life after work.</strong> In the video you sent us, you say retirement is about living the life you want to live. A documentary can show that life.</span></div><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span><span data-fid="f064"><strong>Each episode can also give you Shorts.</strong> You already publish Shorts regularly, and scenes filmed at a retiree's home would give you new material for them.</span></div></div></div>
+      </div>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-num">02</div>
+      <div class="idea-body">
+        <div class="scale-label" data-fid="f065">Short-Form Episodic &middot; Transformation, 3 to 5 minutes</div>
+        <div class="idea-title" data-fid="f066">A makeover series with a reveal</div>
+        <div class="prec"><div class="prec-label" data-fid="f067">The format, and a company that has already run it</div><dl class="prec-spec"><dt data-fid="f068">Format</dt><dd data-fid="f069">Makeover show. Something that is not working at the start, the people who fix it in the middle, and a reveal at the end.</dd><dt data-fid="f070">Entertainment reference</dt><dd data-fid="f071"><em>Queer Eye</em> (the series where five experts spend a week making over one person's home, look and confidence, and the episode ends on the reveal)</dd><dt data-fid="f072">A company that did it</dt><dd data-fid="f073">IKEA USA are producing <em>IKEA Home Tour</em>, where a squad of their own employees travels to a real family's home and makes over a room. They sent staff rather than celebrities, so the result looks like something a viewer could copy.</dd><dt data-fid="f074">Episode length</dt><dd data-fid="f075">3 to 5 minutes per episode</dd></dl><div class="proj-video-embed video-facade" data-yt="9vwtjTTPbLs" role="button" tabindex="0" aria-label="Play video: IKEA Home Tour, family bedroom makeover"><img class="vf-thumb" src="https://i.ytimg.com/vi/9vwtjTTPbLs/hqdefault.jpg" alt="" onerror="this.style.display='none'"><span class="vf-play" aria-hidden="true"></span><span class="vf-title">Family Bedroom Makeover &middot; IKEA Home Tour</span></div><div class="stat-strip stat-strip-sm"><div class="stat-cell"><div class="stat-num" data-fid="f076">4,081,170</div><div class="stat-label" data-fid="f077">Views, One Episode</div></div><div class="stat-cell"><div class="stat-num" data-fid="f078">245</div><div class="stat-label" data-fid="f079">Videos In The Series</div></div><div class="stat-cell"><div class="stat-num" data-fid="f080">59.6M</div><div class="stat-label" data-fid="f081">Views Across The Playlist</div></div></div><p class="prec-note" data-fid="f082">IKEA's own award entry claims store sales up an average of 4.1% during the weeks the first season aired. Runtime and view count read from YouTube on 24 August 2026. <a href="https://www.youtube.com/watch?v=9vwtjTTPbLs" target="_blank" rel="noopener">Watch the episode</a></p></div>
+        <div class="apply" data-talex-scope="personalized"><div class="apply-label" data-fid="f083">How Root Financial could use it</div><p data-fid="f084">This makeover series could be built around the Retirement Makeover videos you made in 2024. Each episode would start with someone's retirement plan as it stands, follow the work you do on it, and end with the new plan. Viewers would learn how a plan comes together while they wait to see how it turns out.</p></div>
+        <div class="why-block" data-talex-scope="personalized"><div class="why-label" data-fid="f085">Why a makeover fits your channel</div><div class="why-list"><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></span><span data-fid="f086"><strong>Your viewers have already watched this idea.</strong> Your three Retirement Makeover videos have between 63,487 and 109,423 views each. The median for your full-length videos is about 23,000. Those three run over 30 minutes, and this version would be much shorter.</span></div><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span><span data-fid="f087"><strong>It keeps the teaching.</strong> You would still explain taxes, Social Security and spending, with one person's plan as the example.</span></div><div class="why-item"><span class="why-icon"><svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></span><span data-fid="f088"><strong>Every episode has an ending.</strong> Each one would finish by showing the new plan, so viewers find out how it turned out.</span></div></div></div>
+      </div>
+    </div>
+
+</div>
+
+<hr class="rule-orange"/>
+
+<div class="cta-block">
+  <div class="cta-eyebrow" data-fid="f089">An Intro Call With Our Team</div>
+  <h2 class="disp cta-headline" data-fid="f090">Tell Us What You Think</h2>
+  <p class="cta-sub" data-talex-scope="personalized" data-fid="f091">The reel is yours to keep. If you'd like to talk about making more of them, or about either of these ideas, book a short call with us.</p>
+  <a class="cta-primary" href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank" rel="noopener">Book A Call With Our Team →</a>
+  <div class="cta-reply" data-fid="f092">Or just reply on LinkedIn and tell me what you actually thought.</div>
+</div>
+<footer class="site-footer">
+    <span class="footer-brand">Talex Media</span>
+    <div class="footer-links">
+      <a href="https://www.talexmedia.com" target="_blank">talexmedia.com</a>
+      <a href="mailto:solutions@talexmedia.com">solutions@talexmedia.com</a>
+      <a href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank">Book a Call</a>
+    </div>
+    <div class="footer-copy" data-fid="f093">© 2026 Talex Media LLC · Prepared for James Conole · December 2026</div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  function load(el){
+    if(el.getAttribute("data-loaded")) return;
+    var id = el.getAttribute("data-yt");
+    var f = document.createElement("iframe");
+    f.setAttribute("src","https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0");
+    f.setAttribute("title","Video player");
+    f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
+    f.setAttribute("allowfullscreen","");
+    el.innerHTML = ""; el.appendChild(f); el.setAttribute("data-loaded","1");
+  }
+  document.querySelectorAll(".video-facade").forEach(function(el){
+    el.addEventListener("click", function(){ load(el); });
+    el.addEventListener("keydown", function(ev){
+      if(ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); load(el); }
+    });
+  });
+})();
+</script>
+<!-- tm-shared-edit:start -->
+<style>
+#tm-edit{position:fixed;right:16px;top:16px;z-index:9999;display:flex;gap:8px;align-items:center;font-family:'Oswald','DM Sans',system-ui,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#tm-edit button,#tm-edit .tm-s{border:0;border-radius:999px;padding:8px 14px;background:rgba(26,24,22,.88);color:#EDE7DF;font:inherit;letter-spacing:inherit;text-transform:inherit;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+#tm-edit button{cursor:pointer}
+#tm-edit button:hover{background:#1A1816;color:#fff}
+#tm-edit .tm-toggle.on,#tm-edit .tm-retry{background:#E85A0C;color:#fff}
+#tm-edit .tm-s.ok{color:#8FD3A8}
+#tm-edit .tm-s.bad{background:#7a2414;color:#fff}
+#tm-edit .tm-s.warn{background:#8a5a00;color:#fff}
+#tm-edit [hidden]{display:none}
+body.tm-editing [data-fid]{outline:1px dashed rgba(232,90,12,.5);outline-offset:3px;border-radius:3px;cursor:text}
+body.tm-editing [data-fid]:focus{outline:2px solid #E85A0C;background:rgba(232,90,12,.05)}
+body.tm-editing [data-fid].tm-conflict-field{outline:2px solid #d0661c;background:rgba(208,102,28,.08)}
+#tm-conflict{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:10000;width:min(720px,calc(100vw - 32px));background:#1A1816;color:#EDE7DF;border-top:3px solid #E85A0C;border-radius:14px;padding:14px 16px;box-shadow:0 18px 44px rgba(0,0,0,.35);font-family:'DM Sans',system-ui,sans-serif;font-size:14px;line-height:1.45}
+#tm-conflict[hidden]{display:none}
+#tm-conflict .tm-ch{font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#f7a46d;margin-bottom:10px}
+#tm-conflict .tm-cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+#tm-conflict .tm-col{background:rgba(255,255,255,.05);border-radius:10px;padding:10px 12px;max-height:24vh;overflow:auto}
+#tm-conflict .tm-cl{font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a89e96;margin-bottom:4px}
+#tm-conflict a{color:inherit}
+#tm-conflict .tm-ca{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+#tm-conflict button{cursor:pointer;border:1px solid #5a5048;background:transparent;color:#EDE7DF;border-radius:999px;padding:7px 14px;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+#tm-conflict button.primary{background:#E85A0C;border-color:#E85A0C;color:#fff}
+@media(max-width:560px){#tm-edit{top:auto;bottom:12px;right:12px}#tm-conflict .tm-cmp{grid-template-columns:1fr}}
+@media print{#tm-edit,#tm-conflict{display:none!important}body.tm-editing [data-fid]{outline:0}}
+body.tm-editing .channel-link{pointer-events:none}
+body.tm-editing .channel-card [data-fid]{position:relative;z-index:2}
+</style>
+<script>
+/* Talex shared editing: one link for Tom, Evan and the client.
+   Injected by tools/shared-edit.py on, removed by tools/shared-edit.py off.
+   Each text field (data-fid) saves on its own to /drafts/<KEY>/fields/<fid> with a
+   compare-and-set (ETag + rev), so two editors never silently overwrite each other.
+   Saved text is rebuilt through an allowlist, never injected as raw HTML.
+   Unsaved work stays in localStorage until the server confirms it. */
+(function(){
+  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-stories-37806d2afcfbb84a", "build": "b59fe3683a6b", "tags": ["a", "b", "br", "em", "i", "span", "strong"], "classes": []};
+  var DB=CFG.db, KEY=CFG.key, FIELDS=DB+'/drafts/'+KEY+'/fields';
+  var LS_DRAFT='talex-edit-draft:'+KEY+':'+CFG.build, LS_CACHE='talex-edit-cache:'+KEY+':'+CFG.build, LS_CLIENT='talex-edit-client';
+  var TAGS={},CLASSES={};CFG.tags.forEach(function(t){TAGS[t.toUpperCase()]=1});CFG.classes.forEach(function(c){CLASSES[c]=1});
+  var DROP={SCRIPT:1,STYLE:1,IFRAME:1,OBJECT:1,EMBED:1,TEMPLATE:1,SVG:1,IMG:1,VIDEO:1,AUDIO:1,LINK:1,META:1,FORM:1,INPUT:1,BUTTON:1,TEXTAREA:1,SELECT:1};
+  var SAFE_HREF=/^(https?:|mailto:|#)/i;
+
+  function lsGet(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+  function rand(){var a=new Uint8Array(8);try{crypto.getRandomValues(a)}catch(e){for(var j=0;j<8;j++)a[j]=Math.random()*256|0}return Array.prototype.map.call(a,function(b){return('0'+b.toString(16)).slice(-2)}).join('')}
+  var CLIENT=(function(){try{var c=localStorage.getItem(LS_CLIENT);if(!c){c=rand();localStorage.setItem(LS_CLIENT,c)}return c}catch(e){return rand()}})();
+
+  /* ---------- safe text ---------- */
+  function copyClean(src,dst){
+    for(var n=src.firstChild;n;n=n.nextSibling){
+      if(n.nodeType===3){dst.appendChild(document.createTextNode(n.nodeValue));continue}
+      if(n.nodeType!==1)continue;
+      var tag=n.tagName.toUpperCase();
+      if(DROP[tag])continue;
+      if(!TAGS[tag]){copyClean(n,dst);continue}
+      var e=document.createElement(tag.toLowerCase());
+      var cls=[];(n.getAttribute('class')||'').split(/\s+/).forEach(function(c){if(CLASSES[c])cls.push(c)});
+      if(cls.length)e.className=cls.join(' ');
+      if(tag==='SPAN'&&n.getAttribute('data-talex-quote')==='verified')e.setAttribute('data-talex-quote','verified');
+      if(tag==='A'){var h=n.getAttribute('href')||'';if(SAFE_HREF.test(h.trim())){e.setAttribute('href',h.trim());if(!/^#/.test(h.trim())){e.setAttribute('target','_blank');e.setAttribute('rel','noopener')}}}
+      copyClean(n,e);dst.appendChild(e);
+    }
+  }
+  function serialize(el){var d=document.createElement('div');copyClean(el,d);return d.innerHTML}
+  function render(el,html){
+    var doc=new DOMParser().parseFromString('<!doctype html><body>'+String(html),'text/html');
+    var frag=document.createDocumentFragment();copyClean(doc.body,frag);
+    while(el.firstChild)el.removeChild(el.firstChild);el.appendChild(frag);
+  }
+
+  /* ---------- fields ---------- */
+  var F={},order=[];
+  [].forEach.call(document.querySelectorAll('[data-fid]'),function(el){
+    var fid=el.getAttribute('data-fid');
+    F[fid]={fid:fid,el:el,rev:0,synced:serialize(el),dirty:false,saving:false,timer:null,conflict:null,error:null};order.push(fid);
+  });
+
+  /* ---------- toolbar ---------- */
+  var bar=document.createElement('div');bar.id='tm-edit';bar.setAttribute('data-tm-ui','1');
+  var pill=document.createElement('span');pill.className='tm-s';pill.setAttribute('role','status');pill.setAttribute('aria-live','polite');pill.hidden=true;
+  var retryBtn=document.createElement('button');retryBtn.type='button';retryBtn.className='tm-retry';retryBtn.textContent='Retry';retryBtn.hidden=true;
+  var editBtn=document.createElement('button');editBtn.type='button';editBtn.className='tm-toggle';editBtn.textContent='Edit';
+  bar.appendChild(pill);bar.appendChild(retryBtn);bar.appendChild(editBtn);document.body.appendChild(bar);
+  var box=document.createElement('div');box.id='tm-conflict';box.hidden=true;box.setAttribute('data-tm-ui','1');box.setAttribute('role','alertdialog');document.body.appendChild(box);
+  var editing=false,loadState='idle',okMessage=null,flashTimer=null;
+
+  function setEditing(on){
+    editing=on;document.body.classList.toggle('tm-editing',on);editBtn.textContent=on?'Done editing':'Edit';editBtn.classList.toggle('on',on);
+    order.forEach(function(k){if(on)F[k].el.setAttribute('contenteditable','true');else F[k].el.removeAttribute('contenteditable')});
+    if(on){ensureLoaded().catch(function(){});refresh();updateStatus()}else{flush()}
+  }
+  editBtn.onclick=function(){setEditing(!editing)};
+  retryBtn.onclick=function(){retryAll()};
+
+  function updateStatus(){
+    var dirty=0,saving=0,errs=0,conflicts=0,offline=false;
+    order.forEach(function(k){var f=F[k];if(f.dirty)dirty++;if(f.saving)saving++;if(f.error){errs++;if(f.error==='offline')offline=true}if(f.conflict)conflicts++});
+    var text='',cls='',showRetry=false;
+    if(conflicts){text=conflicts===1?'1 edit needs your choice':conflicts+' edits need your choice';cls='warn'}
+    else if(errs){text=offline?'Offline · edits kept in this browser':'Not saved · edits kept in this browser';cls='bad';showRetry=true}
+    else if(loadState==='failed'&&editing){text='Could not load shared edits';cls='bad';showRetry=true}
+    else if(saving){text='Saving…'}
+    else if(dirty){text='Unsaved changes'}
+    else if(loadState==='loading'&&editing){text='Loading shared edits…'}
+    else if(okMessage){text=okMessage;cls='ok'}
+    else if(editing){text='All changes saved';cls='ok'}
+    pill.textContent=text;pill.className='tm-s '+cls;pill.hidden=!text;retryBtn.hidden=!showRetry;
+    renderConflict();
+  }
+  function flashOk(m){okMessage=m;updateStatus();clearTimeout(flashTimer);flashTimer=setTimeout(function(){okMessage=null;updateStatus()},3500)}
+  function renderConflict(){
+    var f=null;for(var j=0;j<order.length;j++){if(F[order[j]].conflict){f=F[order[j]];break}}
+    order.forEach(function(k){F[k].el.classList.toggle('tm-conflict-field',!!F[k].conflict)});
+    if(!f){box.hidden=true;box.textContent='';box.removeAttribute('data-for');return}
+    if(box.getAttribute('data-for')===f.fid&&!box.hidden)return;
+    box.setAttribute('data-for',f.fid);box.textContent='';
+    var h=document.createElement('div');h.className='tm-ch';h.textContent='This text was also changed in another browser';
+    var cmp=document.createElement('div');cmp.className='tm-cmp';
+    function col(label,html){var c=document.createElement('div');c.className='tm-col';var l=document.createElement('div');l.className='tm-cl';l.textContent=label;var b=document.createElement('div');render(b,html);c.appendChild(l);c.appendChild(b);return c}
+    cmp.appendChild(col('Yours',f.conflict.mine));cmp.appendChild(col('Saved version',f.conflict.theirs.html||''));
+    var act=document.createElement('div');act.className='tm-ca';
+    var go=document.createElement('button');go.type='button';go.textContent='Show me';go.onclick=function(){f.el.scrollIntoView({block:'center',behavior:'smooth'})};
+    var take=document.createElement('button');take.type='button';take.textContent='Use saved version';take.onclick=function(){useTheirs(f.fid)};
+    var keep=document.createElement('button');keep.type='button';keep.className='primary';keep.textContent='Keep mine';keep.onclick=function(){keepMine(f.fid)};
+    act.appendChild(go);act.appendChild(take);act.appendChild(keep);box.appendChild(h);box.appendChild(cmp);box.appendChild(act);box.hidden=false;
+  }
+
+  /* ---------- local recovery ---------- */
+  function saveLocal(f){var d=lsGet(LS_DRAFT)||{};d[f.fid]={html:serialize(f.el),base:f.rev,at:Date.now()};lsSet(LS_DRAFT,d)}
+  function dropLocal(fid){var d=lsGet(LS_DRAFT);if(d&&d[fid]){delete d[fid];lsSet(LS_DRAFT,d)}}
+  function cacheServer(f,v){var c=lsGet(LS_CACHE)||{};c[f.fid]={html:v.html,rev:v.rev};lsSet(LS_CACHE,c)}
+
+  /* ---------- load / refresh ---------- */
+  function applyServer(data,fromCache){
+    if(!data||typeof data!=='object')return;
+    Object.keys(data).forEach(function(fid){
+      var f=F[fid],v=data[fid];
+      if(!f||!v||typeof v.html!=='string'||typeof v.rev!=='number')return;
+      if(f.conflict&&!fromCache&&v.rev>f.conflict.theirs.rev)f.conflict.theirs=v;
+      if(v.rev<=f.rev||f.dirty||f.saving||f.conflict)return;
+      render(f.el,v.html);f.rev=v.rev;f.synced=serialize(f.el);if(!fromCache)cacheServer(f,v);
+    });
+  }
+  var loadPromise=null;
+  function load(){
+    loadState='loading';updateStatus();
+    loadPromise=fetch(FIELDS+'.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})
+      .then(function(d){if(d===null)lsSet(LS_CACHE,{});applyServer(d,false);loadState='ok';restoreLocal();updateStatus()})
+      .catch(function(e){loadState='failed';loadPromise=null;updateStatus();throw e});
+    return loadPromise;
+  }
+  function ensureLoaded(){return loadState==='ok'?Promise.resolve():(loadPromise||load())}
+  function refresh(){if(loadState!=='ok'||document.hidden)return;fetch(FIELDS+'.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){applyServer(d,false);updateStatus()}).catch(function(){})}
+  function restoreLocal(){
+    var d=lsGet(LS_DRAFT);if(!d)return;var n=0;
+    Object.keys(d).forEach(function(fid){
+      var f=F[fid],x=d[fid];if(!f||!x||typeof x.html!=='string'){dropLocal(fid);return}
+      if(f.dirty||f.saving||f.conflict)return;
+      var t=document.createElement('div');render(t,x.html);var clean=serialize(t);
+      if(clean===f.synced){dropLocal(fid);return}
+      if(f.rev===x.base){render(f.el,clean);f.dirty=true;n++;schedule(f,50)}
+      else f.conflict={mine:clean,theirs:{html:f.synced,rev:f.rev}};
+    });
+    if(n)flashOk(n===1?'Restored 1 unsaved edit':'Restored '+n+' unsaved edits');
+  }
+
+  /* ---------- saving ---------- */
+  var chain=Promise.resolve();
+  function schedule(f,ms){clearTimeout(f.timer);f.timer=setTimeout(function(){f.timer=null;enqueue(f)},ms==null?900:ms)}
+  function enqueue(f){if(f.queued)return chain;f.queued=true;chain=chain.then(function(){f.queued=false;return saveField(f,0)});return chain}
+  function httpError(r){var e=new Error('http '+r.status);e.status=r.status;return e}
+  function saveField(f,attempt){
+    if(!f.dirty||f.conflict)return Promise.resolve();
+    f.saving=true;f.error=null;updateStatus();var html,base;
+    return ensureLoaded().then(function(){
+      if(f.conflict||!f.dirty)return 'skip';
+      html=serialize(f.el);base=f.rev;
+      if(html===f.synced){f.dirty=false;dropLocal(f.fid);return 'same'}
+      return fetch(FIELDS+'/'+f.fid+'.json',{cache:'no-store',headers:{'X-Firebase-ETag':'true'}}).then(function(r){
+        if(!r.ok)throw httpError(r);var etag=r.headers.get('ETag');if(!etag)throw new Error('missing etag');
+        return r.json().then(function(v){return{etag:etag,v:v}});
+      }).then(function(x){
+        var v=x.v,srv=(v&&typeof v.rev==='number')?v.rev:0;
+        if(srv!==base){if(v&&v.html===html){f.rev=srv;f.synced=html;cacheServer(f,v);return 'same'}f.conflict={mine:html,theirs:v||{html:'',rev:srv}};return 'conflict'}
+        var body={html:html,rev:base+1,at:{'.sv':'timestamp'},by:CLIENT};
+        return fetch(FIELDS+'/'+f.fid+'.json',{method:'PUT',cache:'no-store',headers:{'if-match':x.etag,'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){
+          if(r.status===412)return 'race';if(!r.ok)throw httpError(r);
+          return r.json().then(function(s){f.rev=s.rev;f.synced=s.html;cacheServer(f,s);return 'ok'});
+        });
+      });
+    }).then(function(res){
+      f.saving=false;
+      if(res==='race'&&attempt<3)return saveField(f,attempt+1);
+      if(res==='race')f.error='http';
+      if(res==='ok'||res==='same'){if(serialize(f.el)===f.synced){f.dirty=false;dropLocal(f.fid)}else{saveLocal(f);schedule(f,300)}}
+      updateStatus();
+    },function(e){f.saving=false;f.error=(navigator.onLine===false||!e.status)?'offline':'http';if(window.console)console.warn('Save failed for '+f.fid+':',e&&e.message);updateStatus()});
+  }
+  function keepMine(fid){var f=F[fid];if(!f||!f.conflict)return;var mine=f.conflict.mine;f.rev=f.conflict.theirs.rev||0;f.synced=f.conflict.theirs.html||'';f.conflict=null;box.removeAttribute('data-for');render(f.el,mine);f.dirty=true;saveLocal(f);updateStatus();enqueue(f)}
+  function useTheirs(fid){var f=F[fid];if(!f||!f.conflict)return;var t=f.conflict.theirs;render(f.el,t.html||'');f.rev=t.rev||0;f.synced=serialize(f.el);f.conflict=null;f.dirty=false;box.removeAttribute('data-for');dropLocal(fid);if(t.rev)cacheServer(f,t);updateStatus()}
+  function retryAll(){order.forEach(function(k){F[k].error=null});var p=loadState==='ok'?Promise.resolve():load();return p.then(function(){return flush()},function(){updateStatus()})}
+  function flush(){
+    order.forEach(function(k){var f=F[k];if(f.timer){clearTimeout(f.timer);f.timer=null}if(f.dirty&&!f.conflict)enqueue(f)});
+    return chain.then(function(){var bad=order.some(function(k){var f=F[k];return f.dirty||f.error||f.conflict});if(!bad)flashOk('All changes saved');else updateStatus();return !bad});
+  }
+
+  /* ---------- events ---------- */
+  function fieldFrom(t){var el=t&&t.closest?t.closest('[data-fid]'):null;return el?F[el.getAttribute('data-fid')]:null}
+  document.addEventListener('input',function(e){
+    if(!editing)return;var f=fieldFrom(e.target);if(!f)return;
+    if(serialize(f.el)===f.synced&&!f.saving){f.dirty=false;clearTimeout(f.timer);dropLocal(f.fid)}
+    else{f.dirty=true;f.error=null;saveLocal(f);schedule(f)}
+    okMessage=null;updateStatus();
+  },true);
+  document.addEventListener('paste',function(e){if(!editing||!fieldFrom(e.target))return;e.preventDefault();var t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t)},true);
+  document.addEventListener('drop',function(e){if(editing&&fieldFrom(e.target))e.preventDefault()},true);
+  document.addEventListener('click',function(e){if(editing&&fieldFrom(e.target)&&e.target.closest('a'))e.preventDefault()},true); /* links inside or around a field never navigate while editing */
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&editing&&fieldFrom(e.target))e.target.blur()});
+  window.addEventListener('online',function(){retryAll()});
+  window.addEventListener('beforeunload',function(e){var p=order.some(function(k){return F[k].dirty||F[k].saving});if(p){order.forEach(function(k){if(F[k].dirty)saveLocal(F[k])});e.preventDefault();e.returnValue='';return ''}});
+  setInterval(refresh,12000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh()});
+
+  window.talexEdit={setEditing:setEditing,flush:flush,retry:retryAll,key:KEY,
+    state:function(){return{load:loadState,editing:editing,fields:order.length,dirty:order.filter(function(k){return F[k].dirty}),saving:order.filter(function(k){return F[k].saving}),errors:order.filter(function(k){return F[k].error}),conflicts:order.filter(function(k){return F[k].conflict})}}};
+
+  applyServer(lsGet(LS_CACHE),true);
+  load().catch(function(){});
+})();
+</script>
+<!-- tm-shared-edit:end -->
+</body>
+</html>
